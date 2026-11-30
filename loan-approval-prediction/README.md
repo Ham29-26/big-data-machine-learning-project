@@ -8,22 +8,24 @@ The project involves exploring and preprocessing a loan prediction dataset, deve
 
 ## Dataset
 
-The project uses the **Loan Eligibility Prediction** dataset by Prabhakaran, obtained from Kaggle.
+The project uses the Loan Eligibility Prediction dataset published on [Kaggle](https://www.kaggle.com/competitions/loan-eligibility-prediction/data).
 
 The dataset contains 614 records and 13 columns, including applicant information, financial details, credit history and loan status.
 
-The target variable is `Loan_Status`, which represents whether a loan application was approved or rejected.
+The target variable is `Loan_Status`, representing whether a loan application was approved or rejected.
 
 ### Dataset Setup
 
-The raw dataset is not included in this repository. To obtain and use it:
+The original CSV file is not included in this repository. To obtain and use the dataset:
 
-1. Download the Loan Eligibility Prediction dataset from its original Kaggle source.
-2. Upload the dataset to Kaggle as a separate dataset.
-3. Open the notebook in Kaggle and attach the uploaded dataset using **Add Input**.
-4. Update the CSV file path in the notebook to match the location of the uploaded dataset.
+1. Visit the [Kaggle dataset page](https://www.kaggle.com/competitions/loan-eligibility-prediction/data).
+2. Sign in to Kaggle and accept the competition rules if required.
+3. Download the dataset file used in this project.
+4. Upload the dataset to Kaggle as a separate dataset, if necessary.
+5. Open the notebook and attach the dataset using **Add Input**.
+6. Update the CSV file path in the notebook to match the location of the attached dataset.
 
-**Original dataset source:** [Insert the original Kaggle dataset URL]
+**Note:** The dataset is subject to the original Kaggle competition rules. Please refer to the source page for its usage and redistribution conditions.
 
 ## Implementation
 
