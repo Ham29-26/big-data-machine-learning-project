@@ -8,27 +8,29 @@ The analysis covers three police force areas: West Midlands, West Yorkshire and 
 
 ## Dataset
 
-The project uses monthly street-level crime CSV files obtained from the [Police.uk data portal](https://data.police.uk/data/).
+The project uses monthly street-level crime CSV files published by [Police.uk](https://data.police.uk/data/).
 
-The dataset contains **72 CSV files**, organised into monthly folders, with three police force area files per month.
-
-The analysis covers:
+The dataset covers January 2024 to December 2025 and includes three police force areas:
 - West Midlands
 - West Yorkshire
 - Merseyside
 
+This produces 72 CSV files in total, with three files per month.
+
 ### Dataset Setup
 
-The raw dataset is not included in this repository due to its size. To obtain and use the data:
+The raw dataset is not included in this repository. To obtain the data:
 
-1. Visit the [Police.uk data portal](https://data.police.uk/data/).
-2. Download the relevant monthly street-level crime data for the three police force areas.
-3. Extract the downloaded files while preserving their monthly folder structure.
-4. Upload the main crime dataset folder to Kaggle as a separate dataset.
-5. Open the notebook in Kaggle and attach the uploaded dataset using **Add Input**.
-6. Update the dataset root directory in the notebook to match the location of the uploaded files.
+1. Visit the [Police.uk data download page](https://data.police.uk/data/).
+2. Select crime data for the period January 2024 to December 2025.
+3. Select West Midlands, West Yorkshire and Merseyside as the police forces.
+4. Generate and download the CSV files.
+5. Extract the downloaded files, preserving their monthly folder structure.
+6. Upload the extracted dataset folder to Kaggle as a separate dataset.
+7. Attach the dataset to the notebook using Kaggle's **Add Input** feature.
+8. Update the dataset root directory in the notebook to match the location of the uploaded files.
 
-The notebook uses recursive file retrieval to locate the monthly CSV files, so the monthly folder structure should be preserved.
+**Important:** The notebook expects 72 monthly CSV files, with three police force area files for each month. The original data is published under the Open Government Licence v3.0.
 
 ## Implementation
 
